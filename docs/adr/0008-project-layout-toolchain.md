@@ -8,12 +8,12 @@ Issue: #30
 
 AI CLI Orchestrator uses the following bootstrap baseline:
 
-- Node.js 24.21.0 LTS
-- pnpm 12.9.1
+- Node.js 24.24.0 LTS
+- pnpm 12.30.1
 - Rust 1.99.0 stable
 - React 19.3.0
 - TypeScript 7.0.2
-- Vite 8.3.2
+- Vite 8.3.8
 - @vitejs/plugin-react 6.1.2
 - Tauri 2.x, with current stable JS tooling verified at @tauri-apps/cli 2.12.1
 - Rust Tauri crates resolved by CI at tauri 2.12.1 / tauri-build 2.7.1
