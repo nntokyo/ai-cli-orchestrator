@@ -26,7 +26,7 @@ jobs:
       - name: Activate pnpm
         run: |
           corepack enable
-          corepack prepare pnpm@12.9.1 --activate
+          corepack prepare pnpm@12.30.1 --activate
 
       - name: Verify pnpm lockfile
         run: pnpm install --frozen-lockfile --lockfile-only
@@ -69,7 +69,7 @@ jobs:
       - name: Activate pnpm
         run: |
           corepack enable
-          corepack prepare pnpm@12.9.1 --activate
+          corepack prepare pnpm@12.30.1 --activate
 
       - name: Install frontend dependencies
         run: pnpm install --frozen-lockfile
